@@ -83,7 +83,7 @@ cd ..
 # (可选) 设置代理，如果在国内网络环境
 export HTTP_PROXY=http://your-proxy:port
 export HTTPS_PROXY=http://your-proxy:port
-chmod +x build.sh
+chmod +x build.sh docker-build.sh
 ./build.sh sdks/openwrt-sdk-x86-64 x86_64
 ```
 **编译 ARM64 版本:**
