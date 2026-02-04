@@ -1,0 +1,17 @@
+config settings
+    option listen_port '8080'
+    option listen_scheme 'http'
+    option cert_file '/etc/nat-path-proxy/cert.pem'
+    option key_file '/etc/nat-path-proxy/key.pem'
+    option timeout '30'
+    option max_conns '1000'
+
+# 示例：主机名 -> IP 映射
+config map
+    option hostname 'nas'
+    option ip '192.168.2.10'
+
+config map
+    option hostname 'cam1'
+    option ip '192.168.2.11'
+
