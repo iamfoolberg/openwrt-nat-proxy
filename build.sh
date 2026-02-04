@@ -28,7 +28,9 @@ fi
 
 if ! docker images | grep -q "openwrt-builder"; then
     LOG_INFO "Docker 镜像不存在，开始构建..."
+    cd docker
     docker build -t openwrt-builder:nat-proxy .
+    cd ..
 fi
 
 if [ ! -d "$SDK_DIR" ]; then
